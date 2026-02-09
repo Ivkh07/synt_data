@@ -1,0 +1,270 @@
+================================================================================
+DATASET DESCRIPTION: bank_customers_example
+Generated: 2026-02-08T18:05:53.018663
+================================================================================
+
+DATASET STRUCTURE:
+- Total rows: 1,000
+- Total columns: 8
+- Column names: customer_id, age, income, credit_score, account_type, region, balance, target
+- Target column: target
+
+TARGET VARIABLE ANALYSIS:
+- Column: target
+- Task type: binary_classification
+- Class distribution:
+    Class 0: 712 (71.20%)
+    Class 1: 288 (28.80%)
+- Class balance ratio: 0.4045
+  WARNING: Imbalanced dataset detected!
+- Negative class (0): 0
+- Positive class (1): 1
+
+NUMERICAL FEATURES:
+- Count: 6
+
+  Feature: customer_id
+    - Data type: int64
+    - Non-null count: 1,000
+    - Unique values: 1,000
+    - Mean: 500.5000
+    - Median: 500.5000
+    - Std deviation: 288.8194
+    - Min: 1.0000
+    - Max: 1000.0000
+    - Q1 (25%): 250.7500
+    - Q3 (75%): 750.2500
+    - IQR: 499.5000
+    - Skewness: 0.0000
+    - Kurtosis: -1.2000
+    - Distribution type: approximately_uniform
+    - Note: Values are integer-like (should be generated as integers)
+    - Percentiles:
+      p5: 50.9500
+      p10: 100.9000
+      p25: 250.7500
+      p50: 500.5000
+      p75: 750.2500
+      p90: 900.1000
+      p95: 950.0500
+      p99: 990.0100
+
+  Feature: age
+    - Data type: int64
+    - Non-null count: 1,000
+    - Unique values: 65
+    - Mean: 43.5440
+    - Median: 43.5000
+    - Std deviation: 14.5700
+    - Min: 18.0000
+    - Max: 89.0000
+    - Q1 (25%): 33.0000
+    - Q3 (75%): 53.0000
+    - IQR: 20.0000
+    - Skewness: 0.2334
+    - Kurtosis: -0.2464
+    - Distribution type: approximately_normal
+    - Note: Values are integer-like (should be generated as integers)
+    - Percentiles:
+      p5: 18.9500
+      p10: 24.0000
+      p25: 33.0000
+      p50: 43.5000
+      p75: 53.0000
+      p90: 63.0000
+      p95: 68.0000
+      p99: 81.0200
+
+  Feature: income
+    - Data type: float64
+    - Non-null count: 950
+    - Missing values: 50 (5.00%)
+    - Unique values: 950
+    - Mean: 65132.2715
+    - Median: 57991.0703
+    - Std deviation: 37909.5151
+    - Min: 11066.1712
+    - Max: 520798.6893
+    - Q1 (25%): 40252.9391
+    - Q3 (75%): 80110.6871
+    - IQR: 39857.7480
+    - Skewness: 3.0453
+    - Kurtosis: 24.0846
+    - Distribution type: right_skewed_possibly_exponential_or_lognormal
+    - Percentiles:
+      p5: 24687.2042
+      p10: 29934.9321
+      p25: 40252.9391
+      p50: 57991.0703
+      p75: 80110.6871
+      p90: 109879.9148
+      p95: 132409.0005
+      p99: 191334.7044
+
+  Feature: credit_score
+    - Data type: float64
+    - Non-null count: 980
+    - Missing values: 20 (2.00%)
+    - Unique values: 234
+    - Mean: 697.8337
+    - Median: 697.0000
+    - Std deviation: 53.0958
+    - Min: 554.0000
+    - Max: 850.0000
+    - Q1 (25%): 661.0000
+    - Q3 (75%): 734.0000
+    - IQR: 73.0000
+    - Skewness: 0.0646
+    - Kurtosis: -0.0400
+    - Distribution type: approximately_normal
+    - Note: Values are integer-like (should be generated as integers)
+    - Percentiles:
+      p5: 611.0000
+      p10: 630.0000
+      p25: 661.0000
+      p50: 697.0000
+      p75: 734.0000
+      p90: 765.0000
+      p95: 784.0000
+      p99: 830.4700
+
+  Feature: balance
+    - Data type: float64
+    - Non-null count: 1,000
+    - Unique values: 1,000
+    - Mean: 5163.3420
+    - Median: 3386.6542
+    - Std deviation: 5205.9989
+    - Min: 0.7888
+    - Max: 36579.5412
+    - Q1 (25%): 1429.9535
+    - Q3 (75%): 7401.7273
+    - IQR: 5971.7737
+    - Skewness: 1.9360
+    - Kurtosis: 5.2992
+    - Distribution type: right_skewed_possibly_exponential_or_lognormal
+    - Percentiles:
+      p5: 252.0603
+      p10: 546.5988
+      p25: 1429.9535
+      p50: 3386.6542
+      p75: 7401.7273
+      p90: 11799.2829
+      p95: 14753.6809
+      p99: 23132.8473
+
+  Feature: target
+    - Data type: int64
+    - Non-null count: 1,000
+    - Unique values: 2
+    - Mean: 0.2880
+    - Median: 0.0000
+    - Std deviation: 0.4531
+    - Min: 0.0000
+    - Max: 1.0000
+    - Q1 (25%): 0.0000
+    - Q3 (75%): 1.0000
+    - IQR: 1.0000
+    - Skewness: 0.9377
+    - Kurtosis: -1.1229
+    - Distribution type: approximately_uniform
+    - Note: Values are integer-like (should be generated as integers)
+    - Percentiles:
+      p5: 0.0000
+      p10: 0.0000
+      p25: 0.0000
+      p50: 0.0000
+      p75: 1.0000
+      p90: 1.0000
+      p95: 1.0000
+      p99: 1.0000
+
+CATEGORICAL FEATURES:
+- Count: 2
+
+  Feature: account_type
+    - Data type: object
+    - Non-null count: 1,000
+    - Unique values: 3
+    - Cardinality: low
+    - Mode: Savings (appears 526 times)
+    - Entropy: 1.4400
+    - Top 10 values with frequencies:
+      'Savings': 526 occurrences (52.60%)
+      'Checking': 309 occurrences (30.90%)
+      'Premium': 165 occurrences (16.50%)
+
+  Feature: region
+    - Data type: object
+    - Non-null count: 1,000
+    - Unique values: 4
+    - Cardinality: low
+    - Mode: South (appears 262 times)
+    - Entropy: 1.9988
+    - Top 10 values with frequencies:
+      'South': 262 occurrences (26.20%)
+      'West': 257 occurrences (25.70%)
+      'East': 244 occurrences (24.40%)
+      'North': 237 occurrences (23.70%)
+
+MISSING DATA SUMMARY:
+- Total missing values: 70
+- Rows with any missing: 69
+- Complete rows: 931
+- Columns with missing data:
+    income: 50 (5.00%)
+    credit_score: 20 (2.00%)
+
+NUMERICAL FEATURES vs TARGET:
+  credit_score:
+    - Correlation with target: 0.2600
+    - Mean (class 0): 689.0858
+    - Mean (class 1): 719.5943
+    - Cohen's d: 0.6008 (medium effect)
+  income:
+    - Correlation with target: 0.2523
+    - Mean (class 0): 59061.6553
+    - Mean (class 1): 80186.5102
+    - Cohen's d: 0.5153 (medium effect)
+  age:
+    - Correlation with target: 0.2480
+    - Mean (class 0): 41.2472
+    - Mean (class 1): 49.2222
+    - Cohen's d: 0.5591 (medium effect)
+  customer_id:
+    - Correlation with target: -0.0413
+    - Mean (class 0): 508.0815
+    - Mean (class 1): 481.7569
+    - Cohen's d: -0.0918 (small effect)
+  balance:
+    - Correlation with target: 0.0057
+    - Mean (class 0): 5144.5082
+    - Mean (class 1): 5209.9032
+    - Cohen's d: 0.0124 (small effect)
+
+CATEGORICAL FEATURES vs TARGET:
+  account_type:
+    - Chi-square p-value: 0.000000
+    - Significant: Yes
+    - Category breakdown (positive class %):
+      Checking: 32.36% (309 samples)
+      Premium: 55.76% (165 samples)
+      Savings: 18.25% (526 samples)
+  region:
+    - Chi-square p-value: 0.369130
+    - Significant: No
+    - Category breakdown (positive class %):
+      East: 33.20% (244 samples)
+      North: 27.43% (237 samples)
+      South: 26.72% (262 samples)
+      West: 28.02% (257 samples)
+
+OUTLIERS (IQR method):
+  age: 9 outliers (0.90%), bounds: [3.0000, 83.0000]
+  income: 34 outliers (3.58%), bounds: [-19533.6830, 139897.3092]
+  credit_score: 6 outliers (0.61%), bounds: [551.5000, 843.5000]
+  balance: 37 outliers (3.70%), bounds: [-7527.7071, 16359.3878]
+
+================================================================================
+END OF DESCRIPTION
+================================================================================
